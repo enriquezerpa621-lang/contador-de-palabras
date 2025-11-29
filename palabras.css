@@ -1,0 +1,48 @@
+body {
+    font-family: "cursive";
+    background-color: aquamarine;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.titulo{
+    font-family:cursive;
+    text-align: center;
+}
+.contenedor {
+    background-color:rgb(255, 255, 255) ;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    max-height: 800%;
+    width: 90%;
+}
+.limites-info {
+    margin: 15px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+    font-size: 0.9em;
+}
+
+.limites-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 5px 0 0 0;
+}
+
+.limites-info h4 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+/* Clases existentes para los contadores */
+.low { color: green; }
+.medium { color: orange; }
+.high { color: red; }

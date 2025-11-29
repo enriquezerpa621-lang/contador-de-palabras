@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de Palabras y Letras</title>
+    <link rel="stylesheet" href="palabras.css">
+</head>
+<body>
+    <h1 class="titulo">Contador en Tiempo Real las Palabras y Caracteres</h1>
+    <br>
+    <div class="contenedor">
+    <h3 id = "palabras"><b> Palabras: </b></h3>
+    <h3 id="letras"> <b>Letras: </b></h3> 
+    <div class="limites-info">
+    <h4>Límites de Color:</h4>
+    <ul>
+        <li style="color: green;">Verde (bajo): Palabras &lt; 50 | Letras &lt; 250</li>
+        <li style="color: orange;">Naranja (Mediano): Palabras 50 a 99 | Letras 250 a 499</li>
+        <li style="color: red;">Rojo (Alto): Palabras ≥ 100 | Letras ≥ 500</li>
+    </ul>
+<textarea  class="textarea" id="textarea" placeholder="Escribe aqui"></textarea>
+<br>
+<br>
+<button onclick="contador()">Contar Ahora</button>  
+    </div>
+    
+    
+</body>
+    <script src="palabras.js"></script>
+</html>
